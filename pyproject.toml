@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "QuantumMaterialsToolkit"
+version = "0.1.0"
+description = "Open-source toolkit for post-processing and analysis of first-principles calculations."
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Amgith" }
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scipy",
+    "typer",
+    "rich",
+    "loguru",
+    "pyyaml",
+    "lxml"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
